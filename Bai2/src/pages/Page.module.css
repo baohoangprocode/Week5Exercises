@@ -1,0 +1,30 @@
+.page {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.themeCard {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  transition: background 0.4s, border-color 0.4s;
+}
+
+.themeCardLabel {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--muted);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.themeIcon {
+  font-size: 3rem;
+  line-height: 1;
+}

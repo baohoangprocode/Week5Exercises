@@ -1,0 +1,25 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f8f6f3;
+  --surface: #ffffff;
+  --border: #e8e4dd;
+  --text: #1c1814;
+  --muted: #9a9086;
+  --accent: #1c1814;
+  --tag-bg: #f0ece6;
+  --red: #d94f3d;
+  --green: #2d7a4f;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  min-height: 100vh;
+}

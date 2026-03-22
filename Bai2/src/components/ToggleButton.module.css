@@ -1,0 +1,16 @@
+.btn {
+  background: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  padding: 10px 22px;
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  border-radius: 2px;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn:hover  { opacity: 0.85; }
+.btn:active { transform: scale(0.97); }

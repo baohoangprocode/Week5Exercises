@@ -1,0 +1,41 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Fraunces', serif;
+  transition: background 0.4s, color 0.4s;
+}
+
+body.light {
+  --bg: #f5f0e8;
+  --bg-2: #ede7d9;
+  --surface: #fff9f0;
+  --border: #d4c9b0;
+  --text: #1a1208;
+  --muted: #8a7a60;
+  --accent: #c14b1e;
+  --accent-text: #fff;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+body.dark {
+  --bg: #0f0c08;
+  --bg-2: #1a1510;
+  --surface: #201a12;
+  --border: #3a3020;
+  --text: #f0e8d8;
+  --muted: #7a6a50;
+  --accent: #e8a050;
+  --accent-text: #0f0c08;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+#root {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  transition: background 0.4s, color 0.4s;
+}
